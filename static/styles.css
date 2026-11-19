@@ -124,6 +124,40 @@
             height: auto;
         }
 
+
+        /* contact.html */
+        .schedule{
+            text-align: center;
+        }
+
+        .contact{
+            text-align: center;
+        }
         
+        fieldset{
+            margin: 0px 100px 0px 100px;
+            padding: 10px;
+            text-align: center;
+            border-radius: 25px;
+        }
+
+        div.input{
+            padding-bottom: 15px;
+            margin-top: 5px;
+        }
+
+        button{
+            border-radius: 15px;
+            background-color: var(--second-color);
+            color: var(--main-color);
+            border-color: var(--main-color);
+            padding: 5px
+        }
+        button:hover{
+            background-color: var(--main-color);
+            border-color: var(--second-color);
+            color: white;
+
+        }
 
 

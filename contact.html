@@ -22,33 +22,46 @@
         </nav>
     </header>
     <main>
-        <h1>Nous contacter...</h1>
-        <div>
-            <h2>Nos horaires :</h2>
+        <div class="container">
+            <img src="" alt="note">
+            <div class="centered">Nous contactez</div>
+        </div>
+        
+        <div class="schedule">
+            <h2 class="title">Nos horaires :</h2>
             <p>9h00 à 12h30</p>
             <p>14h00 à 17h00</p>
         </div>
-        <div>
-            <h2>Nous contactez par...</h2>
+        <div class="contact">
+            <h2 class="title">Nous contactez par...</h2>
             <p>Mail:</p><a href="mailto:info@levit.be">info@levit.be</a>
             <p>Téléphone:</p><a href="tel:+32.83.330.150">+32.83.330.150</a>
         </div>
-        <form action="contact.html" method="get">
-            <fieldset>
-                <h2>Prendre un rendez-vous</h2>
-                <label for="nom">Prénom et Nom</label>
-                <input type="text" name="nom" id="nom" placeholder="Saisissez le nom et prénom">
-                <label for="date">Date et heure</label>
-                <input type="datetime-local" name="date" id="date" placeholder="Sélectionner la date et l'heure">
-                <label for="mail">Adresse Mail</label>
-                <input type="mail" name="mail" id="mail" placeholder="Saisissez une adresse mail">
-                <label for="message">Sujets</label>
-                <textarea name="message" id="message" placeholder="Donner une description brève du sujet du rendez-vous"></textarea>
-                <input type="button" value="Réserver">
-            </fieldset>
+        <div class="formulaire">
+            <h2 class="title">Prendre un rendez-vous</h2>
+            <form action="contact.html" method="get">
+                <fieldset>
+                <div class="input">
+                    <label for="nom">Prénom et Nom <strong>*</strong></label><br>
+                    <input type="text" name="nom" id="nom" placeholder="Saisissez le nom et prénom"required><br>
+                </div>
+                <div class="input">
+                    <label for="date">Date et heure <strong>*</strong></label><br>
+                    <input type="datetime-local" name="date" id="date" placeholder="Sélectionner la date et l'heure"><br>
+                </div>
+                <div class="input">
+                    <label for="mail">Adresse Mail <strong>*</strong></label><br>
+                    <input type="mail" name="mail" id="mail" placeholder="Saisissez une adresse mail" required><br>
+                </div>
+                <div class="input">
+                    <label for="message">Message <strong>*</strong></label><br>
+                    <textarea name="message" id="message" placeholder="Donner une description brève du sujet du rendez-vous" required></textarea><br>
+                </div> 
+                <button>Valider</button>
+                </fieldset>
         </form>
-        <div>
-            <h2>Suivez nous sur nos réseaux!</h2>
+        <div class="network">
+            <h2 class="title">Suivez nous sur nos réseaux!</h2>
             <ul>
                 <li><a href="">Mastodon</a></li>
                 <li><a href="">GitLab</a></li>
@@ -56,15 +69,17 @@
             </ul>  
         </div>
     </main>
-    <footer>
-        <div>
-        <p>LevIT SCS</p>
-        <p>N° d'Entreprises et TVA: BE 0597.601.756</p>
-        <p>Adresse: Route d'Andenne 58B 5340 Faulx-les-Tombes</p>
-        <p>Téléphone: +32.83.330.150</p>
-        <p>Mail: info@levit.be</p>  
-        <p>Horaire: de 9h30 à 12h30 et 14h00 à 17h00</p>   
-        </div>  
+      <footer>
+        <div class="content">
+            <div class="name">LevIT SCS</div>
+            <div class="number">N° d'Entreprises et TVA: BE 0597.601.756</div>
+            <div class="adress">Adresse: Route d'Andenne 58B 5340 Faulx-les-Tombes</div>
+            <div class="tel">Téléphone: +32.83.330.150</div>
+            <div class="mail">
+            <img src="images/favicon/favicon-16x16.png" alt="mail"> info@levit.be
+            </div>
+            <div class="opened">Horaire: de 9h30 à 12h30 et 14h00 à 17h00</div>
+        </div> 
     </footer>
 </body>
 </html>
