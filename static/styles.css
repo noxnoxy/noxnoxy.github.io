@@ -26,27 +26,48 @@
         background-color: var(--second-color);
         color: var(--main-color);
     }
-    
+
     ul.nav li.nav a:hover:not(.active){
         background-color: var(--main-color);
         color:white;
     }
-    /* A CORRIGER */
-    li.nav.active{
-        background-color: var(--main-color);
+
+    li.nav a.active{
+        background-color: #ff8316;
+        color: white;
     }
 
 
     /* footer */
-    .content{
+    footer{
         width: 100%;
-        height: 210px;
+        height: 70px;
         padding: 10px 0px 10px 25px;
         background-color: var(--second-color);
         z-index: -100;
         color:white;
         font-size: 1em;
+    
+        .name{
+        display:flex;
+            float:left;            
+            justify-content: center;
+            align-items: center;
+            width: 30%;
+            height: 100%;
+            color: #ff8316;
+            font-size: 40px;
+        }
+
+        div {
+            display: flex;
+            justify-content: center;
+            margin:auto;
+            font-size: 13px;
+        }
     }
+
+    
 
     /* all pages */
         main strong{
@@ -58,10 +79,13 @@
             background-color: #52575c;
             color: #ff8316;
             padding: 10px;
-            margin: 50px;
+            margin: 10px 50px 10px 50px;
         }
 
-
+        .title-img{
+            color: var(--main-color);
+            font-size: 50px;
+        }
         .base{
             text-align: justify;
             margin: 50px;
@@ -94,7 +118,6 @@
             transform: translate(-30%, -50%);
         }
         .centered{
-            font-size: 25px;
             position: absolute;
             top: 50%;
             left: 50%;
@@ -160,4 +183,24 @@
 
         }
 
+ 
+        .social li::marker{
+            color: var(--main-color);
+            padding: 10px;
+        }
 
+        .social li#mastodon::marker{
+            content: "🦣";
+        }
+        .social li#gitlab::marker{
+            content: "🦊";
+        }
+
+        .social li#github::marker{
+            content: "🐙";
+        }
+        
+
+        .social li a{
+            text-decoration: none;
+        }
