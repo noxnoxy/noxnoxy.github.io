@@ -1,11 +1,13 @@
    :root{
     --main-color: #ff8316;
     --second-color: #52575c;
+    --hover-color: #ce6b15;
    }
    html body{
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
    }
+ 
    /* Navbar */
 
     ul.nav{
@@ -91,6 +93,18 @@
             margin: 50px;
             margin-top: 10px;
         }
+        .column{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+
+        }
+        .column h2{
+            column-span: all;
+            margin-bottom: 20px;
+            margin:0;
+        }
+      
         /* accueil.html */
         .container img{
             background-size: cover;
@@ -130,7 +144,7 @@
         }
 
         #contactus:hover{
-            color:#ce6b15;
+            color:var(--hover-color);
         }
 
         /* about.html */
@@ -145,6 +159,19 @@
             border-radius: 50%;
             max-width: 250px;
             height: auto;
+        }
+
+        /* projet.html */
+        .link::marker{
+            content:"✓";
+            color: var(--main-color);
+        }
+        .link a{
+            text-decoration: none;
+            color: var(--main-color);
+        }
+        .link a:hover{
+            color: var(--hover-color);
         }
 
 
@@ -203,4 +230,19 @@
 
         .social li a{
             text-decoration: none;
+        }
+
+
+        /* Version Mobile */
+        @media (max-width: 768px) {
+            .column{
+                grid-template-columns: 1fr; 
+            }
+
+        .column article:not(:first-child) {
+            border-left: none;            
+            padding-left: 0;               
+            border-top: 1px solid #cccccc; 
+            padding-top: 20px;             
+        }
         }
