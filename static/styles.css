@@ -97,12 +97,24 @@
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 15px;
-
+        }
+        .marge{
+            margin: 50px
+        }
+        .column article{
+            display: flex;
+            flex-direction: column;
         }
         .column h2{
-            column-span: all;
             margin-bottom: 20px;
             margin:0;
+        }
+        .column img{
+            height: 200px;
+            display: block;
+            border-radius: 50%;
+            margin-bottom: 15px;
+
         }
       
         /* accueil.html */
@@ -148,18 +160,6 @@
         }
 
         /* about.html */
-        div.left{
-            display:flex;
-            align-items: center;
-            gap: 20px;
-
-        }
-    
-        .about{
-            border-radius: 50%;
-            max-width: 250px;
-            height: auto;
-        }
 
         /* projet.html */
         .link::marker{
@@ -235,14 +235,16 @@
 
         /* Version Mobile */
         @media (max-width: 768px) {
+            /* Fix navbar and footer*/
+            /* Fix img container*/
             .column{
                 grid-template-columns: 1fr; 
             }
 
-        .column article:not(:first-child) {
-            border-left: none;            
-            padding-left: 0;               
-            border-top: 1px solid #cccccc; 
-            padding-top: 20px;             
-        }
+            .column article:not(:first-child) {
+                border-left: none;            
+                padding-left: 0;               
+                border-top: 1px solid #cccccc; 
+                padding-top: 20px;             
+            }
         }
