@@ -300,6 +300,10 @@
         @media (max-width: 768px) {
             /* Fix navbar and footer*/
             /* Fix img container*/
+
+            .html{
+                margin-right: -56px;
+            }
             .column{
                 grid-template-columns: 1fr; 
             }
@@ -309,5 +313,19 @@
                 padding-left: 0;               
                 border-top: 1px solid #cccccc; 
                 padding-top: 20px;             
+            }
+
+            .projet img{
+                height: 150px; 
+                float: inline-end; 
+                margin-bottom: 15px;
+            }
+
+            .conf-title{
+                margin: 0;
+            }
+
+            .podcast{
+                margin: 0;
             }
         }
