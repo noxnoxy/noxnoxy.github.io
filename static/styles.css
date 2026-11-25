@@ -163,15 +163,38 @@
 
         /* projet.html */
 
+        /* Projets Libres */
+        .projet img{
+            height: 250px;
+        }
+
+        .admin{
+            float: right;
+            margin-left: 25px;
+        }
+
+        .classy{
+            float: left;
+            margin-right: 25px;
+        }
+
+        .drf{
+            float:right;
+            margin-left: 25px;
+        }
+
+        /* Section Conférences*/
         .conf{
             margin-left: 50px;
             margin-right: 50px;
         }
-
+        
+        
         .others ul{
             margin-left: 45px;
 
         }
+        /* list marker */
         .link::marker{
             content:"✓";
             color: var(--main-color);
