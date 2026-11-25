@@ -162,6 +162,16 @@
         /* about.html */
 
         /* projet.html */
+
+        .conf{
+            margin-left: 50px;
+            margin-right: 50px;
+        }
+
+        .others ul{
+            margin-left: 45px;
+
+        }
         .link::marker{
             content:"✓";
             color: var(--main-color);
