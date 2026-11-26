@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="static/styles.css">
+    <script src="https://kit.fontawesome.com/53b563c455.js" crossorigin="anonymous"></script>
     <title>Levit</title>
 </head>
 <body>
@@ -34,7 +35,7 @@
             <p>Mail:info@levit.be</p>
             <p>Téléphone:+32.83.330.150</p>
         </div>
-        <div class="formulaire">
+        <div class="formulaire" id="here">
             <h2 class="title">Prendre un rendez-vous</h2>
             <form action="contact.html" method="get">
                 <fieldset>
@@ -58,25 +59,37 @@
                 </fieldset>
         </form>
         <div class="network">
-            <h2 class="title">Suivez nous sur nos réseaux!</h2>
-            <ul class="social">
-                <li id="mastodon"><a href="">Mastodon</a></li>
-                <li id="gitlab"><a href="">GitLab</a></li>
-                <li id="github"><a href="">GitHub</a></li>
-            </ul>  
+            <h2 class="title">Nos bureaux</h2>
+             
         </div>
     </main>
-      <footer>
-        <div class="content">
-            <div class="name">LevIT SCS</div>
-            <div class="number">N° d'Entreprises et TVA: BE 0597.601.756</div>
-            <div class="adress">Adresse: Route d'Andenne 58B 5340 Faulx-les-Tombes</div>
-            <div class="tel">Téléphone: +32.83.330.150</div>
-            <div class="mail">
-                <img src="static/images/favicon/mail/favicon-16x16.png" alt="mail"> info@levit.be
+     <footer>
+        <div class="col-1">
+            <h3>Menu</h3>
+            <a href="accueil.html">Accueil</a>
+            <a href="about.html">A propos</a>
+            <a href="projet.html">Projets</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="col-2">
+            <h3>LevIT SCS</h3>
+            <p>BE0597.601.756<br>Route d'Andenne 58B<br>5340, Faulx-les-Tombes<br>Belgique</p>
+            <form>
+                <a href="contact.html#here"><button>Nous contacter</button></a>
+            </form>
+        </div>
+        <div class="col-3">
+            <h3>CONTACT</h3>
+            <p>de 9h à 12h30 et<br> de 14h00 à 17h00</p>
+            <p>info@levit.be</p>
+            <p>+32.83.330.150</p>
+            <div class="social">
+                <a href="https://github.com/nanuxbe" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://gitlab.levitnet.be/levit" target="_blank"><i class="fa-brands fa-gitlab"></i></a>
+                <a href="https://mastodon.social/@EmmaDelescolle" target="_blank"><i class="fa-brands fa-mastodon"></i></a>
             </div>
-            <div class="opened">Horaire: de 9h30 à 12h30 et 14h00 à 17h00</div>
-        </div> 
+
+        </div>
     </footer>
 </body>
 </html>
