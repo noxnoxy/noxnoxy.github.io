@@ -67,7 +67,7 @@
             color: white;
             margin-bottom: 10px;
         }
-        
+
         .col-1 a:hover{
             color: var(--main-color);
         }
@@ -284,10 +284,6 @@
         .schedule{
             text-align: center;
         }
-
-        .contact{
-            text-align: center;
-        }
         
         fieldset{
             margin: 0px 100px 0px 100px;
@@ -314,6 +310,28 @@
             color: white;
 
         }
+
+        .office img{
+            float: left;
+            margin: 0px 25px 25px 50px;
+            border-radius: 10px;
+        }
+
+        .office p{
+            margin-left: 50px;
+            margin-top: 20px;
+        }
+
+        .office .adress{
+            margin-top: 50px;
+        }
+
+        .office i{
+            margin-right: 10px;
+            color: var(--main-color);
+        }
+
+        
 
  
         
