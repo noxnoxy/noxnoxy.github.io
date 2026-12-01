@@ -36,15 +36,15 @@
                 <fieldset>
                 <div class="input">
                     <label for="nom">Prénom et Nom <strong>*</strong></label><br>
-                    <input type="text" name="nom" id="nom" placeholder="Saisissez le nom et prénom"required><br>
+                    <input type="text" name="nom" id="nom" placeholder="Saisissez le nom et prénom" required><br>
                 </div>
                 <div class="input">
                     <label for="date">Date et heure <strong>*</strong></label><br>
-                    <input type="datetime-local" name="date" id="date" placeholder="Sélectionner la date et l'heure"><br>
+                    <input type="datetime-local" name="date" id="date" required><br>
                 </div>
                 <div class="input">
                     <label for="mail">Adresse Mail <strong>*</strong></label><br>
-                    <input type="mail" name="mail" id="mail" placeholder="Saisissez une adresse mail" required><br>
+                    <input type="email" name="mail" id="mail" placeholder="Saisissez une adresse mail" required><br>
                 </div>
                 <div class="input">
                     <label for="message">Message <strong>*</strong></label><br>
@@ -52,16 +52,19 @@
                 </div> 
                 <button>Valider</button>
                 </fieldset>
-        </form>
+             </form>
+        </div>
+        <h2 class="title">Nos bureaux</h2>
         <div class="office">
-            <h2 class="title">Nos bureaux</h2>
-            <img src="static/images/resized/map.png" usermap="image-map" alt="carte de la rue où se situe les bureaux">
-            <p class="adress"><i class="fa-solid fa-address-book"></i>Route d'Andenne 58B<br>5340 Faulx-les-Tombes<br>Belgique</p>
-            <p><i class="fa-solid fa-envelope"></i>info@levit.be</p>
-            <p><i class="fa-solid fa-phone"></i>+32.83.330.150</p>
-            <map name="image-map">
-                <area target="" alt="place" title="place" href="" coords="169,210,NaN" shape="circle">
-            </map>  
+            
+            <div class="map">
+                <iframe width="640" height="350" src="https://www.openstreetmap.org/export/embed?bbox=5.032730698585511%2C50.42867048786559%2C5.036378502845765%2C50.43052948433626&amp;layer=mapnik" style="border: 1px solid black"></iframe>
+                <br/><small><a href="https://www.openstreetmap.org/#map=18/50.429600/5.034555">Afficher une carte plus grande</a></small>
+            </div> 
+            <div class="map-info">           
+                <p>Route d'Andenne 58B<br>5340, Faulx-les-Tombes<br>Belgique</p>
+                <p>+32.83.330.150<br>info@levit.be</p>
+            </div>
         </div>
     </main>
      <footer>

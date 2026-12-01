@@ -201,8 +201,6 @@
             color:var(--hover-color);
         }
 
-        /* about.html */
-
         /* projet.html */
 
         /* Projets Libres */
@@ -311,25 +309,21 @@
 
         }
 
-        .office img{
-            float: left;
-            margin: 0px 25px 25px 50px;
-            border-radius: 10px;
+        .office .map{
+            display: block;
+            margin-left: 20px;
+            margin-right: 20px;      
+        }
+        
+        .office{
+            display: flex;
+            margin-bottom: 10px;
         }
 
-        .office p{
-            margin-left: 50px;
-            margin-top: 20px;
-        }
 
-        .office .adress{
-            margin-top: 50px;
-        }
 
-        .office i{
-            margin-right: 10px;
-            color: var(--main-color);
-        }
+        
+
 
         
 
