@@ -346,6 +346,14 @@
             margin-bottom: 10px;
         }
 
+        .map a{
+            color: var(--main-color);
+        }
+
+        .map a:hover{
+            color: var(--hover-color);
+        }
+
 
         /* Version Mobile */
         @media (max-width: 768px) {
